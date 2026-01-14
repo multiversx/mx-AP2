@@ -16,9 +16,9 @@
 
 from datetime import datetime
 from datetime import timezone
-from typing import Any, Dict, Optional
+from typing import Any, Dict, Optional, Union
 
-from ap2.types.payment_request import PaymentCurrencyAmount
+from a2a.types.payment_request import PaymentCurrencyAmount
 from pydantic import BaseModel
 from pydantic import Field
 
@@ -91,7 +91,7 @@ class PaymentReceipt(BaseModel):
   amount: PaymentCurrencyAmount = Field(
       ..., description="The monetary amount of the payment."
   )
-  payment_status: Success | Error | Failure = Field(
+  payment_status: Union[Success, Error, Failure] = Field(
       ..., description="The status of the payment."
   )
   payment_method_details: Optional[Dict[str, Any]] = Field(

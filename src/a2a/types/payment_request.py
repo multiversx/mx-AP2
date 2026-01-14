@@ -24,7 +24,7 @@ https://www.w3.org/TR/payment-request/
 
 from typing import Any, Dict, Optional
 
-from ap2.types.contact_picker import ContactAddress
+from a2a.types.contact_picker import ContactAddress
 from pydantic import BaseModel
 from pydantic import Field
 

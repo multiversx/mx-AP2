@@ -18,9 +18,9 @@ from datetime import datetime
 from datetime import timezone
 from typing import Optional
 
-from ap2.types.payment_request import PaymentItem
-from ap2.types.payment_request import PaymentRequest
-from ap2.types.payment_request import PaymentResponse
+from a2a.types.payment_request import PaymentItem
+from a2a.types.payment_request import PaymentRequest
+from a2a.types.payment_request import PaymentResponse
 from pydantic import BaseModel
 from pydantic import Field
 
